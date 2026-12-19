@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Manuel Ortiz — Portfolio & CV</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 980px; margin: 0 auto; }
+    header, .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+    header { padding: 2rem; margin-bottom: 1.5rem; }
+    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 0.75rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    .actions { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      cursor: pointer;
+      text-decoration: none;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--accent);
+      color: var(--bg);
+      background: var(--accent);
+    }
+    .btn.secondary { background: transparent; color: var(--text); border-color: var(--border); }
+    section { margin-top: 1.5rem; }
+    h2 { font-size: 1.25rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+    h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.14);
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 1.2rem; }
+    li { margin-bottom: 0.35rem; }
+    .role-meta { font-size: 0.85rem; color: var(--accent); margin-bottom: 0.4rem; }
+    @media print {
+      body { background: #fff; color: #000; padding: 0; }
+      header, .card { background: #fff; border-color: #ccc; }
+      p, li { color: #111; }
+      .actions { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Juan Manuel Ortiz</h1>
+      <div class="subtitle">Automatización · Desarrollo de Sistemas · IoT · Electrónica, Impresión 3D y Soporte</div>
+      <p class="meta">Concordia, Entre Ríos, Argentina · (0345) 156020240 · ortiz.juanmanuel@outlook.com</p>
+      <p class="meta">Movilidad propia (moto y auto) · Carnet A3-B1 · Disponibilidad Full Time · Inglés intermedio</p>
+      <div class="actions">
+        <a class="btn" href="#proyectos">Proyectos (2017–2026)</a>
+        <a class="btn secondary" href="#experiencia">Experiencia</a>
+        <a class="btn secondary" href="mailto:ortiz.juanmanuel@outlook.com">Contactar</a>
+        <button class="btn secondary" onclick="window.print()">Guardar CV como PDF</button>
+      </div>
+    </header>
+
+    <section>
+      <h2>Perfil profesional</h2>
+      <div class="card">
+        <p>
+          Técnico en computación y automatización con experiencia práctica en desarrollo de software a medida,
+          integración cliente-servidor en VPS, flujos con IA en n8n, diseño y programación de placas electrónicas
+          para el agro, codificación y trazabilidad industrial, impresión 3D y reparación de hardware.
+        </p>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos y evolución (2017–2026)</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">2026 · IA & Web (n8n)</span>
+          <h3>Agente de IA para gastronomía + Panel Web</h3>
+          <p>Asistente conectado a una interfaz web con acceso a stock, fidelización y vista de cocina para gestión integral de pedidos.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026 · IoT, Linux & Cloud</span>
+          <h3>Sistema Arcade para Alquiler (Batocera + ESP32)</h3>
+          <p>Consola arcade con Batocera Linux, temporizador con ESP32, pantalla 6x12 de tiempo restante para el jugador y registro automático en Google Sheets (cantidad de habilitaciones, tiempos y cliente).</p>
+        </article>
+        <article class="card">
+          <span class="tag">2025 · Visual Basic + PHP / VPS</span>
+          <h3>Remisería El Martillo v2 (Cliente-Servidor)</h3>
+          <p>Actualización conectada a servidor VPS con PHP para control de pedidos, movimientos por auto, facturación a clientes fijos y comunicación con el operador.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2025 · IoT Rural</span>
+          <h3>Sensores de temperatura (Congelados del Huerto & Rucarán)</h3>
+          <p>Sistemas autónomos de monitoreo y alertas de temperatura en campo para protección de cultivos en dos establecimientos.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2025 · Trazabilidad & Etiquetado</span>
+          <h3>Etiquetado exportación y codificación de potes</h3>
+          <p>Etiquetas de trazabilidad para clientes del exterior y codificación de potes de arándanos mediante sistemas de tinta recargables por cartucho.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2025–2026 · Manufactura Aditiva</span>
+          <h3>Impresión 3D (Ender 3)</h3>
+          <p>Operación, calibración y laminado con filamentos PLA y PETG para piezas, carcasas y desarrollos a medida.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2024–2025 · Proceso Frutícola</span>
+          <h3>Mejora de recepción — Congelados del Huerto</h3>
+          <p>Optimización del sistema de recepción de fruta orientado a líneas de congelado.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2022 · Visual Basic</span>
+          <h3>Sistema de gestión para rotisería</h3>
+          <p>Cálculo de costos, control de stock, liquidación y visualización en pantalla de escritorio.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2020 · Visual Basic</span>
+          <h3>Remisería El Martillo v1</h3>
+          <p>Sistema de despacho con reloj/temporizador para asignar pedidos y controlar tiempos de móviles.</p>
+        </article>
+        <article class="card">
+          <span class="tag">2017–2018 · Excel Macros</span>
+          <h3>Recepción y salida de arándanos</h3>
+          <p>Cálculo rápido de fruta neta (cosechador, origen y variedad) y carga de cajas terminadas por cliente en tajado.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiencia laboral y actividad técnica</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Servicio técnico y desarrollos autónomos</h3>
+          <div class="role-meta">Autónomo · 2025–2026</div>
+          <ul>
+            <li><strong>Sistemas y PCs:</strong> formateo, carga de drivers y software en Windows, Linux (Ubuntu) y Linux Server.</li>
+            <li><strong>Electrónica:</strong> reparación de fuentes conmutadas y placas a medida.</li>
+            <li><strong>Celulares, TV Box y 3D:</strong> pantallas, pines de carga, desbloqueo/recuperación de cuentas Google, firmware en TV Box; Ender 3 (PLA/PETG).</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Congelados del Huerto</h3>
+          <div class="role-meta">Recepción y Mantenimiento · 2024–2025</div>
+          <ul>
+            <li>Recepción de arándanos, frambuesas y zarzamoras; mejora de recepción.</li>
+            <li>Etiquetas de exportación, trazabilidad y codificación de potes con tinta por cartucho.</li>
+            <li>Impresoras térmicas (Zebra y otras), cámaras, alarmas, portones eléctricos y Starlink.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Lo de Mia</h3>
+          <div class="role-meta">Propietario / Responsable operativo · 2022–2023</div>
+          <ul>
+            <li>Gestión integral del comercio, compras y proveedores.</li>
+            <li>Control de stock, ventas y facturación.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Agroberries S.A.</h3>
+          <div class="role-meta">Jefe de empaque / Trazabilidad · 2016–2021</div>
+          <ul>
+            <li>Supervisión de packing, trazabilidad, calidad, voice pick y cuadratura.</li>
+            <li>Mantenimiento informático y eléctrico básico.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Conocimientos y formación</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Lenguajes, plataformas y hardware</h3>
+          <ul>
+            <li><strong>Sistemas y servidores:</strong> Linux (Ubuntu), Linux Server, Windows (formateo, drivers y software).</li>
+            <li><strong>Lenguajes y backend:</strong> Visual Basic, PHP, JavaScript, SQL, MySQL, MongoDB, HTML, CSS3, C, C++.</li>
+            <li><strong>Automatización, impresión y taller:</strong> n8n, MicroPLC, placas propias, VPS, impresoras térmicas (Zebra y otras), Ender 3 (PLA/PETG), fuentes conmutadas y móviles.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Formación y certificaciones</h3>
+          <ul>
+            <li>Certificado Automatización con MicroPLC — UTN Resistencia (2022).</li>
+            <li>Tecnicatura Superior en Programación — UTN Concordia (en pausa).</li>
+            <li>Perito Mercantil — Colegio Nac. Alejandro Carbó N.º 14 (2011).</li>
+            <li>Certificaciones Microsoft Office — Futurekids (2003) y Carbó (2011).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
